@@ -36,7 +36,7 @@ Wiki page: [M804](../../../../PAGES/M804.md)
 - **Title block:** (349, 13)–(428, 30) mm: WBS WAADS BeCk bybtemB LTD · DATE · 804 · RELAY switeheR
 - **Wiring (first pass):** 82 connected wire groups from 649 runs; labelled ends: 323 mm → DATE; 24 mm → WBS; 7 mm → DATE
 
-Every curve, box, word and wire group: [1973 - 804-02-001 - 8X1 RELAY SWITCHER MODULE SCHEMATIC - DRN GC - ISS 2 (traced).json](../SCHEMATICS/1973%20-%20804-02-001%20-%208X1%20RELAY%20SWITCHER%20MODULE%20SCHEMATIC%20-%20DRN%20GC%20-%20ISS%202%20(traced).json) (the CAD file: `1973 - 804-02-001 - 8X1 RELAY SWITCHER MODULE SCHEMATIC - DRN GC - ISS 2 (traced).dxf`).
+Every curve, box, word and wire group: [1973 - 804-02-001 - 8X1 RELAY SWITCHER MODULE SCHEMATIC - DRN GC - ISS 2 (traced).json](../SCHEMATICS/1973%20-%20804-02-001%20-%208X1%20RELAY%20SWITCHER%20MODULE%20SCHEMATIC%20-%20DRN%20GC%20-%20ISS%202%20%28traced%29.json) (the CAD file: `1973 - 804-02-001 - 8X1 RELAY SWITCHER MODULE SCHEMATIC - DRN GC - ISS 2 (traced).dxf`).
 
 ## Full text
 
