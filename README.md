@@ -1,6 +1,6 @@
 # M804 8x1 Relay Switcher Module · Routing
 
-Ward-Beck Systems M804, 1973|6. Wiki page: [M804 on WBSps.ca](https://wardbecksystems.github.io/WBSps.ca/PAGES/M804.html)
+Ward-Beck Systems M804, 1973|6. Wiki page: [M804 on WBSps.ca](https://wardbecksystems.github.io/WBSps.ca/WBSps.ca/Github.WardBeckSystems/MODULES.ROUTING.M804-8x1-Relay-Switcher-Module/)
 
 | Folder | What is in it | Files |
 |---|---|---|

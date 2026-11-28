@@ -1,5 +1,5 @@
 # 1973 - 804-02-001 - 8X1 RELAY SWITCHER MODULE SCHEMATIC - DRN GC - ISS 2.jpg
-Wiki page: [M804](../../../../PAGES/M804.md)
+Wiki page: [M804](../)
 
 
 - **Year:** 1973 (title block date)
